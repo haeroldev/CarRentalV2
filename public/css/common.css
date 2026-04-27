@@ -1,0 +1,74 @@
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Poppins",sans-serif;
+}
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background : url('/images/background.jpg');
+}
+
+/*forms and inputs*/
+input {
+    color: #fff;
+}
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 14px;
+    background: transparent;
+}
+
+.input-box input:focus {
+    outline: none;
+    border: 1px solid #ccc;
+}
+
+.input-box label {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    padding: 0 5px;
+    color: #fff;
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+/* Floating Label */
+.input-box input:focus + label,
+.input-box input:valid + label 
+{
+    top: -8px;
+    /* font-size: 14px; */
+    color: #fff;
+
+}
+
+/*icon*/
+.input-box i {
+	position: absolute;
+	right: 20px;
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 18px;
+    color: #FF8C00;
+	
+}
+.input-box i.bi-eye-fill,i.bi-eye-slash-fill{
+	cursor: pointer;
+}
